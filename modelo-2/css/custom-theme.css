@@ -12,12 +12,15 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
   font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
   color: var(--text-main);
   overflow-x: hidden;
+  max-width: 100%;
 }
 
 section[id] {
@@ -69,11 +72,56 @@ section[id] {
 }
 
 .navbar-clinic .navbar-toggler {
-  border-color: rgba(255, 255, 255, 0.35);
+  border: 1.5px solid rgba(255, 255, 255, 0.45) !important;
+  color: #FFFFFF !important;
+  border-radius: 8px;
+  padding: 6px 10px !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
-.navbar-clinic .navbar-toggler-icon {
-  filter: invert(1);
+@media (max-width: 991.98px) {
+  .navbar-clinic .navbar-nav {
+    display: flex !important;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 0.75rem;
+  }
+  .navbar-clinic .navbar-collapse.show {
+    display: block !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    margin-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+  #inicio.hero-clinic {
+    padding: 94px 0 42px !important;
+    text-align: center;
+  }
+  .hero-clinic h1 {
+    font-size: clamp(1.65rem, 6vw, 2.25rem) !important;
+    line-height: 1.2 !important;
+  }
+  .hero-clinic p.lead {
+    font-size: 0.96rem !important;
+  }
+  .hero-clinic .d-flex.flex-wrap {
+    justify-content: center;
+  }
+  .hero-clinic .hero-photo {
+    max-height: 240px !important;
+  }
+  .why-us-photo {
+    min-height: 220px !important;
+    max-height: 260px !important;
+  }
+  .py-5 {
+    padding-top: 2.75rem !important;
+    padding-bottom: 2.75rem !important;
+  }
+  .clinic-contact-card {
+    padding: 1.25rem !important;
+  }
 }
 
 /* Hero dividido */

@@ -12,12 +12,15 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
   font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
   color: var(--text-main);
   overflow-x: hidden;
+  max-width: 100%;
   background-color: #FFFFFF;
 }
 
@@ -220,4 +223,40 @@ section[id] {
 
 .footer-clinic a:hover {
   color: var(--brand-accent);
+}
+
+@media (max-width: 767.98px) {
+  .hero-editorial {
+    padding: 2rem 0 1.75rem;
+    text-align: center;
+  }
+  .hero-editorial h1 {
+    font-size: clamp(1.65rem, 6vw, 2.2rem) !important;
+    line-height: 1.2 !important;
+  }
+  .hero-editorial p.lead {
+    font-size: 0.96rem !important;
+  }
+  .hero-editorial .d-flex.flex-wrap {
+    justify-content: center;
+  }
+  .hero-editorial-img {
+    max-height: 230px;
+  }
+  .editorial-split,
+  .steps-band,
+  .py-5 {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+  .step-card img {
+    height: 120px;
+  }
+  .clinical-highlight img {
+    min-height: 200px;
+    max-height: 240px;
+  }
+  .agendamento-box {
+    padding: 1.25rem;
+  }
 }

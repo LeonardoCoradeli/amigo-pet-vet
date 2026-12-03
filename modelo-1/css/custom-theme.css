@@ -12,12 +12,15 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
   font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
   color: var(--text-main);
   overflow-x: hidden;
+  max-width: 100%;
 }
 
 section[id],
@@ -330,8 +333,59 @@ footer[id] {
   color: var(--brand-accent);
 }
 
+@media (max-width: 991.98px) {
+  .banner {
+    padding-top: 1.75rem;
+  }
+  .py-5 {
+    padding-top: 2.75rem !important;
+    padding-bottom: 2.75rem !important;
+  }
+  .about-img-wrap img {
+    min-height: 240px;
+    max-height: 280px;
+  }
+}
+
 @media (max-width: 767.98px) {
+  .hero-carousel .carousel-item {
+    min-height: 430px;
+  }
   .hero-carousel .carousel-item img {
-    height: 430px;
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+  .hero-carousel .carousel-caption {
+    position: relative !important;
+    inset: auto !important;
+    min-height: 430px;
+    padding: 2.5rem 1.25rem !important;
+  }
+  .hero-carousel .carousel-caption h1,
+  .hero-carousel .carousel-caption h2 {
+    font-size: clamp(1.55rem, 6vw, 2.2rem) !important;
+    line-height: 1.2 !important;
+  }
+  .hero-carousel .carousel-caption p.lead {
+    font-size: 0.96rem !important;
+    line-height: 1.45 !important;
+  }
+  .hero-badge {
+    font-size: 0.78rem;
+    padding: 5px 12px;
+  }
+  .hero-carousel .carousel-control-prev,
+  .hero-carousel .carousel-control-next {
+    display: none !important;
+  }
+  .agendamento-info-photo {
+    height: 185px;
+  }
+  .agendamento-form-card,
+  .agendamento-info-card {
+    padding: 1.25rem;
   }
 }
